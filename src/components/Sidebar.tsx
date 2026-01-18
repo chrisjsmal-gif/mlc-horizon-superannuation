@@ -48,12 +48,7 @@ export default function Sidebar({
         })}
       </nav>
 
-      <div className="mt-4 rounded-xl border border-black/10 bg-white px-3 py-3 text-xs text-black/70">
-        Colors: <span className="font-semibold text-black">orange</span>,{" "}
-        <span className="font-semibold text-black">yellow</span>,{" "}
-        <span className="font-semibold text-black">black</span>,{" "}
-        <span className="font-semibold text-black">white</span>.
-      </div>
+  
     </aside>
   );
 }
