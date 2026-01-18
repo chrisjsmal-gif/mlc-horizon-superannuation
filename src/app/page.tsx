@@ -67,7 +67,7 @@ export default function Page() {
             <Card title="Beneficiary 1">
               <Row label="Name" value="Renen Hadar (spouse)" />
               <Row label="Personal / Individual" value="Yes" />
-              <Row label="Contact Email" value="renenhadar@gmail.com" variant="email" />
+              <Row label="Contact Email" value="renenhadar@gmail.com" />
               <Row label="Contact Phone" value="no phone number registered" />
               <Row label="Residential Address" value="484 Curra Estate Rd, Curra Qld, Australia 4570" />
             </Card>
