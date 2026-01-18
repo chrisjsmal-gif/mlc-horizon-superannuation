@@ -1,13 +1,7 @@
 ﻿import { NextResponse } from "next/server";
+import { clearAuthedCookie } from "@/lib/auth";
 
 export async function POST() {
-  const res = NextResponse.json({ ok: true });
-  res.cookies.set("mlc_session", "", {
-    httpOnly: true,
-    sameSite: "lax",
-    secure: process.env.NODE_ENV === "production",
-    path: "/",
-    maxAge: 0,
-  });
-  return res;
+  clearAuthedCookie();
+  return NextResponse.json({ ok: true });
 }

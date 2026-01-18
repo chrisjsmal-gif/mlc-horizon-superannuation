@@ -1,27 +1,19 @@
 ﻿import { NextResponse } from "next/server";
-import { getLoginEnv, signSession } from "@/lib/auth";
+import { setAuthedCookie } from "@/lib/auth";
 
 export async function POST(req: Request) {
-  const body = await req.json().catch(() => null);
-  const email = (body?.email ?? "").toString();
-  const password = (body?.password ?? "").toString();
+  const body = await req.json().catch(() => ({}));
+  const email = String(body?.email ?? "");
+  const password = String(body?.password ?? "");
 
-  const env = getLoginEnv();
+  const ok =
+    email === process.env.AUTH_EMAIL &&
+    password === process.env.AUTH_PASSWORD;
 
-  const ok = email === env.email && password === env.password;
   if (!ok) {
     return NextResponse.json({ ok: false, message: "Invalid credentials" }, { status: 401 });
   }
 
-  const token = signSession(email);
-
-  const res = NextResponse.json({ ok: true });
-  res.cookies.set("mlc_session", token, {
-    httpOnly: true,
-    sameSite: "lax",
-    secure: process.env.NODE_ENV === "production",
-    path: "/",
-    maxAge: 60 * 60 * 8,
-  });
-  return res;
+  setAuthedCookie();
+  return NextResponse.json({ ok: true });
 }
