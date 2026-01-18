@@ -63,11 +63,11 @@ export default function Page() {
       return (
         <div className="rounded-2xl border border-black/10 bg-white p-6 shadow-sm">
           <div className="text-lg font-black">Beneficiaries</div>
-          <div className="mt-4 grid gap-4 md:grid-cols-3">
+          <div className="mt-4 grid gap-4 grid-cols-1 sm:grid-cols-2 xl:grid-cols-3">
             <Card title="Beneficiary 1">
               <Row label="Name" value="Renen Hadar (spouse)" />
               <Row label="Personal / Individual" value="Yes" />
-              <Row label="Contact Email" value="renenhadar@gmail.com" />
+              <Row label="Contact Email" value="renenhadar@gmail.com" variant="email" />
               <Row label="Contact Phone" value="no phone number registered" />
               <Row label="Residential Address" value="484 Curra Estate Rd, Curra Qld, Australia 4570" />
             </Card>
@@ -115,18 +115,24 @@ export default function Page() {
 
 function Row({ label, value }: { label: string; value: string }) {
   return (
-    <div className="flex flex-col gap-1 rounded-xl border border-black/10 bg-white px-4 py-3 sm:flex-row sm:items-center sm:justify-between">
+    <div className="rounded-xl border border-black/10 bg-white px-4 py-3">
       <div className="text-xs font-bold uppercase tracking-wider text-black/50">
         {label}
       </div>
-      <div className="text-sm font-semibold text-black whitespace-nowrap">
+      <div className="mt-1 text-sm font-semibold text-black break-words">
         {value}
       </div>
     </div>
   );
 }
 
-function Card({ title, children }: { title: string; children: React.ReactNode }) {
+function Card({
+  title,
+  children,
+}: {
+  title: string;
+  children: React.ReactNode;
+}) {
   return (
     <div className="rounded-2xl border border-black/10 bg-white p-4 shadow-sm">
       <div className="text-sm font-black">{title}</div>
