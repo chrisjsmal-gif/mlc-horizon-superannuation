@@ -33,7 +33,7 @@ export default function Page() {
           <div className="mt-4 grid gap-3 text-sm">
             <Row label="Fund Name" value="MLC Horizon" />
             <Row label="Account Holder" value="Mr Christie Justin Smal" />
-            <Row label="Account Balance" value=",948.61" />
+            <Row label="Account Balance" value="$336,948.61" />
             <Row label="Inception Year" value="2016" />
           </div>
         </div>
@@ -119,7 +119,9 @@ function Row({ label, value }: { label: string; value: string }) {
       <div className="text-xs font-bold uppercase tracking-wider text-black/50">
         {label}
       </div>
-      <div className="text-sm font-semibold text-black">{value}</div>
+      <div className="text-sm font-semibold text-black whitespace-nowrap">
+        {value}
+      </div>
     </div>
   );
 }
