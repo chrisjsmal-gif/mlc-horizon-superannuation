@@ -14,6 +14,6 @@ export async function POST(req: Request) {
     return NextResponse.json({ ok: false, message: "Invalid credentials" }, { status: 401 });
   }
 
-  setAuthedCookie();
+  await setAuthedCookie();
   return NextResponse.json({ ok: true });
 }

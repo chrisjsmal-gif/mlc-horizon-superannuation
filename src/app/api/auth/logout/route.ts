@@ -2,6 +2,6 @@
 import { clearAuthedCookie } from "@/lib/auth";
 
 export async function POST() {
-  clearAuthedCookie();
+  await clearAuthedCookie();
   return NextResponse.json({ ok: true });
 }

@@ -2,5 +2,6 @@
 import { isAuthedServer } from "@/lib/auth";
 
 export async function GET() {
-  return NextResponse.json({ ok: true, authed: isAuthedServer() });
+  const authed = await isAuthedServer();
+  return NextResponse.json({ ok: true, authed });
 }
