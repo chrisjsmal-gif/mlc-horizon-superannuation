@@ -33,7 +33,7 @@ export default function Page() {
           <div className="mt-4 grid gap-3 text-sm">
             <Row label="Fund Name" value="MLC Horizon" />
             <Row label="Account Holder" value="Mr Christie Justin Smal" />
-            <Row label="Account Balance" value="$336,948.61" />
+            <Row label="Account Balance" value="$435,800.90" />
             <Row label="Inception Year" value="2016" />
           </div>
         </div>
