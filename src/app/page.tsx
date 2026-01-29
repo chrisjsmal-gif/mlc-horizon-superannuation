@@ -32,8 +32,8 @@ export default function Page() {
           <div className="text-lg font-black">Account Details</div>
           <div className="mt-4 grid gap-3 text-sm">
             <Row label="Fund Name" value="MLC Horizon" />
-            <Row label="Account Holder" value="Mr Christie Justin Smal" />
-            <Row label="Account Balance" value="$435,800.90" />
+            <Row label="Account Holder" value="Mr Chris Justin Smal" />
+            <Row label="Account Balance" value="$635,800.90" />
             <Row label="Inception Year" value="2016" />
           </div>
         </div>
@@ -45,8 +45,8 @@ export default function Page() {
         <div className="rounded-2xl border border-black/10 bg-white p-6 shadow-sm">
           <div className="text-lg font-black">Personal Details</div>
           <div className="mt-4 grid gap-3 text-sm">
-            <Row label="Name" value="Christie Justin Smal" />
-            <Row label="Member Number" value="481026" />
+            <Row label="Name" value="Chris Justin Smal" />
+            <Row label="Member Number" value="MLC45892177" />
             <Row label="Personal / Individual" value="Yes" />
             <Row label="Contact Email" value="chris.smal@santos.com" />
             <Row label="Contact Phone" value="+61 438781534" />

@@ -58,7 +58,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     () => ({
       authed,
       loading,
-      welcomeName: authed ? "Christie" : "",
+      welcomeName: authed ? "Chris" : "",
       login,
       logout,
     }),

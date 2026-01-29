@@ -1,12 +1,12 @@
 ﻿"use client";
 
 type MenuKey =
-  | "home"
   | "account"
   | "personal"
   | "beneficiaries"
   | "statements"
   | "reports";
+
 
 export default function Sidebar({
   active,
